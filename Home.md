@@ -78,3 +78,30 @@ services
 d. A database for persistent storage and access of data
 e. API integration with external services
 
+#Tech Stack 
+Flutter, with Dart, is our chosen framework for our frontend development because:
+Dart can be used for both Android and IOS.
+Flutter Advantages
+1. Same UI and Business Logic in All Platforms
+2. Reduced Code Development Time
+3. Increased Time-to-Market Speed
+4. Similar to Native App Performance
+5. Custom, Animated UI of Any Complexity Available
+6. Own Rendering Engine
+7. Simple Platform-Specific Logic Implementation
+8. The Potential Ability to Go Beyond Mobile
+(Dziuba, 2022)
+VS Code with an emulator. We chose to use this IDE because:
+The Live Share feature makes collaboration very easy and the app allows you to directly access a github repository. 
+You can also add a lot of extensions which will make development easier and assist with problem solving.
+Bloc and Cubit are state management packages that work with flutter.
+We will use these to manage all states involved in our program. I believe we will use Cubit since we will only need simple state management.
+We have chosen a PostgreSQL database for this project, because our team is very familiar with it, it is very expandable and it is known for protecting data integrity.
+For Optical character recognition (OCR): 
+Mindee: This OCR API allows you to turn any document into structured data. It has a use case for ‘Receipts and bills automated data extraction’. Data can be extracted from a scanned receipt and categorised according to time, date, supplier, total amount, expense category, taxes etc.
+ML Kit Text Recognition API: Can recognize text in any Latin-based character set. It can also be used to automate data-entry tasks such as processing credit cards, receipts, and business cards. It is also a free and unlimited service.
+Microsoft Azure: Extracts print and handwritten text in images and returns structured content. It provides 5000 free transactions per month.
+Nanonets Receipt OCR for Data Extraction: It can auto-extract meaningful data fields such as sale price, total price, tax rate, tax amount, merchant name, date, discount & more.
+These were the viable options we found which could extract text from a photo. These options are all free and open source. 
+
+
