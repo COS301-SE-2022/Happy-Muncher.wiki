@@ -8,6 +8,46 @@ There is a lack of awareness around financial management in South Africa which c
 The Sales and deals feature, also saves money and time and can also increase food security in a household by finding the cheapest food deals and thus making food more easily accessible.
 The Happy Muncher app can provide a solution to these problems as a budgeting app.
 
-
-
+# System (Functional) Requirements
+a. System Core Requirements
+i. Login
+1. A user should be able to login with any email or
+through the use of the google auth api
+2. Users should remain logged in irrespective of closure of the app,
+sign out should only happen through a signout out button within the
+app
+ii. Inventory
+1. A user should be able edit the inventory
+2. The inventory should be automatically updated from the grocery list
+when items have been bought
+3. The user should be able to specify quantities and expiration dates
+4. The user should receive notifications regarding the inventory eg.
+products about to expire, items that were added to the grocery list
+iii. Grocery list
+1. The user should be able to add and remove items
+2. The list should be convertible to a checklist when shopping
+3. The list should update the inventory when an item has been
+checked off
+4. Ability to scan in receipts after shopping
+5. Update the list and item prices based on the receipt
+3 Diep in die berg,
+Wapadrand, Pretoria, 0050 Retro Rabbit Jvandermerwe@retrorabbit.
+co.za
+iv. Budget
+1. Allow users to add and edit a monthly budget
+2. Create an estimate total per grocery list
+3. Notify the user if estimate total is more than the budget
+4. Update budget after shopping
+5. Keep track of shopping sprees and amounts spent
+v. Meal planner
+1. Allows the user to enter 3 meals a day for a week or month
+2. Caters for an ingredient list per meal
+3. Checks inventory and updates shopping list according to ingredient
+list
+vi. Recipe book
+1. Searchable recipes by food group, calories and cooking time
+2. Indicate if the user has all the ingredients available or needs to go
+shopping
+3. Allows user to add recipe to meal planner and update grocery list
+accordingly
 
