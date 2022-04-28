@@ -78,7 +78,7 @@ services
 d. A database for persistent storage and access of data
 e. API integration with external services
 
-#Tech Stack 
+# Tech Stack 
 Flutter, with Dart, is our chosen framework for our frontend development because:
 Dart can be used for both Android and IOS.
 Flutter Advantages
