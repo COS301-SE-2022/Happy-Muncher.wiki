@@ -9,7 +9,7 @@ The Sales and deals feature, also saves money and time and can also increase foo
 The Happy Muncher app can provide a solution to these problems as a budgeting app.
 
 # System (Functional) Requirements
-a. System Core Requirements
+a. System Core Requirements  
 i. Login
 1. A user should be able to login with any email or
 through the use of the google auth api
