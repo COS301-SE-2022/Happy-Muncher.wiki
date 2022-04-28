@@ -51,3 +51,17 @@ shopping
 3. Allows user to add recipe to meal planner and update grocery list
 accordingly
 
+b. System Optional Requirements
+i. Sales and Specials available at grocery stores
+1. Checks websites for items on special that is also on the users
+grocery list
+2. Notifies user of the deal
+ii. Recipe recommendations
+1. Recommend recipes based on the users previous meal choices and
+grocery lists
+4. Architectural Requirements (Optional)
+Scalability: The system should be able to cater for the ever growing and changing
+items, recipes, and budgets
+Dynamic: Since this is a core building block of a solution it should cater for many
+changes, the system thus needs to be build dynamically to reduce new feature
+
