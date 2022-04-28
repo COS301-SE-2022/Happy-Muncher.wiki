@@ -59,16 +59,21 @@ grocery list
 ii. Recipe recommendations
 1. Recommend recipes based on the users previous meal choices and
 grocery lists
+
+
 4. Architectural Requirements (Optional)
 Scalability: The system should be able to cater for the ever growing and changing
 items, recipes, and budgets
 Dynamic: Since this is a core building block of a solution it should cater for many
 changes, the system thus needs to be build dynamically to reduce new feature
 
+
 6. System Constraints
 a. Open source software
 b. Windows/Linus/MacOS for development
 c. A machine that can run emulators / a physical mobile device to test the app on
+
+
 7. System Design
 a. A mobile application for both android and iOS
 b. State management for in app centralized data access from memory or persisted
