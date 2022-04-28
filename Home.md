@@ -69,12 +69,16 @@ changes, the system thus needs to be build dynamically to reduce new feature
 
 
 6. System Constraints
+
+
 a. Open source software
 b. Windows/Linus/MacOS for development
 c. A machine that can run emulators / a physical mobile device to test the app on
 
 
 7. System Design
+
+
 a. A mobile application for both android and iOS
 b. State management for in app centralized data access from memory or persisted
 data
