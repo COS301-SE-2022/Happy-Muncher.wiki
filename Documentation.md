@@ -1,6 +1,6 @@
 # Documentation
-## SRS Document
-[SRS Document](https://drive.google.com/file/d/1x20VuukqiVTlYZh_muKeNdFzGmm1nnuH/view?usp=sharing)
+## SRS Document and Deployment model
+[SRS Document with deployment model at the end](https://drive.google.com/file/d/1x20VuukqiVTlYZh_muKeNdFzGmm1nnuH/view?usp=sharing)
 ## Architecture Requirements Document
 [Architecture Requirements Document](https://drive.google.com/file/d/1Tqu3ITKMEAa7d0aOIH17ym0sEUIzCN63/view?usp=sharing)
 ## Coding standards Document
